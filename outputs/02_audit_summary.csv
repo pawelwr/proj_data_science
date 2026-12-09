@@ -1,0 +1,18 @@
+metric,value
+Liczba wierszy,23486
+Liczba kolumn (po usunięciu Unnamed: 0),10
+Dokładne duplikaty wierszy,21
+Zduplikowane teksty recenzji (non-null),7
+Unikalne produkty (Clothing ID),1206
+Produkty z dokładnie 1 recenzją,491
+Braki Review Text (n / %),845 (3.60%)
+Braki Title (n / %),3810 (16.22%)
+Braki kategorii (Division/Dept/Class),14
+Literówka Division Name = 'Initmates',1502
+Recenzje z tekstem >= 500 znaków (ucięte w źródle),3668 (16.20%)
+Recenzje zawierające encje HTML,58
+P(Recommended IND = 1),0.8224 (82.24%)
+Strefa graniczna Rating = 3,2871 (12.22%)
+Sprzeczne: Rating >= 4 i Recommended = 0,193
+Sprzeczne: Rating <= 2 i Recommended = 1,110
+Recenzje z Positive Feedback = 0,11176 (47.59%)

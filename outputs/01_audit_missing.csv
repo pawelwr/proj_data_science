@@ -1,0 +1,12 @@
+column,dtype,missing_count,missing_pct,nunique
+Unnamed: 0,int64,0,0.0,23486
+Clothing ID,int64,0,0.0,1206
+Age,int64,0,0.0,77
+Title,str,3810,16.22,13993
+Review Text,str,845,3.6,22634
+Rating,int64,0,0.0,5
+Recommended IND,int64,0,0.0,2
+Positive Feedback Count,int64,0,0.0,82
+Division Name,str,14,0.06,3
+Department Name,str,14,0.06,6
+Class Name,str,14,0.06,20

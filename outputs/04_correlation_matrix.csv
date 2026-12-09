@@ -1,0 +1,7 @@
+feature,Age,Rating,Recommended IND,Positive Feedback Count,Char Length,Word Count
+Age,1.0,0.027,0.031,0.043,0.027,0.025
+Rating,0.027,1.0,0.792,-0.065,-0.073,-0.074
+Recommended IND,0.031,0.792,1.0,-0.069,-0.047,-0.045
+Positive Feedback Count,0.043,-0.065,-0.069,1.0,0.209,0.206
+Char Length,0.027,-0.073,-0.047,0.209,1.0,0.993
+Word Count,0.025,-0.074,-0.045,0.206,0.993,1.0

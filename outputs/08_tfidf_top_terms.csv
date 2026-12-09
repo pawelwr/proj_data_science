@@ -1,0 +1,25 @@
+segment,term,tfidf_not_rec,tfidf_rec,diff
+Nierekomendowane (0),looked,0.0217,0.0052,0.0165
+Nierekomendowane (0),disappointed,0.0171,0.0019,0.0152
+Nierekomendowane (0),like,0.0377,0.0241,0.0136
+Nierekomendowane (0),way,0.0213,0.0083,0.013
+Nierekomendowane (0),wanted,0.0175,0.0046,0.0129
+Nierekomendowane (0),returned,0.0151,0.0022,0.0129
+Nierekomendowane (0),fabric,0.0313,0.0186,0.0126
+Nierekomendowane (0),unfortunately,0.0146,0.0027,0.0119
+Nierekomendowane (0),returning,0.0137,0.0019,0.0117
+Nierekomendowane (0),return,0.0157,0.004,0.0116
+Nierekomendowane (0),huge,0.0137,0.0022,0.0114
+Nierekomendowane (0),wanted love,0.0119,0.0008,0.0111
+Rekomendowane (1),love,0.018,0.0373,-0.0193
+Rekomendowane (1),great,0.0123,0.0305,-0.0181
+Rekomendowane (1),perfect,0.0049,0.0218,-0.0168
+Rekomendowane (1),comfortable,0.0048,0.02,-0.0152
+Rekomendowane (1),fits,0.005,0.0176,-0.0126
+Rekomendowane (1),soft,0.0081,0.0192,-0.0111
+Rekomendowane (1),wear,0.0161,0.0272,-0.011
+Rekomendowane (1),little,0.0093,0.0198,-0.0105
+Rekomendowane (1),size,0.0232,0.0325,-0.0092
+Rekomendowane (1),bought,0.0084,0.0168,-0.0085
+Rekomendowane (1),compliments,0.0007,0.0089,-0.0082
+Rekomendowane (1),perfectly,0.0025,0.0101,-0.0077
